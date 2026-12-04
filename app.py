@@ -1,8 +1,8 @@
 from flask import Flask, redirect, render_template,make_response,send_file ,send_from_directory,url_for
 from flask_restful import Resource, Api ,request 
 from os import system, getcwd,path,getenv
-import pyqrcode
 import png
+import pyqrcode
 
 system("clear")
 cwd = getcwd()
